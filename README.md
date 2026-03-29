@@ -1,5 +1,7 @@
 # Black Hole Light Ray Simulation (Schwarzschild)
 
+<img width="1366" height="768" alt="Image" src="https://github.com/user-attachments/assets/6abbbab9-21fd-43b4-8582-d63a369d970a" />
+
 Numerical simulation of parallel light rays passing near a non-rotating Schwarzschild black hole using 4th-order Runge-Kutta (RK4) integration.
 
 > This repository is a **Computational Physics course assignment**.
@@ -7,9 +9,9 @@ Numerical simulation of parallel light rays passing near a non-rotating Schwarzs
 
 This project estimates the **critical impact parameter** `b_c` numerically and compares it with the analytic value:
 
-\[
+$$
 b_c = 3\sqrt{3}M
-\]
+$$
 
 ---
 
@@ -32,9 +34,9 @@ b_c = 3\sqrt{3}M
 
 The orbit equation used is:
 
-\[
+$$
 \frac{d^2u}{d\phi^2} + u = 3Mu^2, \quad u = \frac{1}{r}
-\]
+$$
 
 It is converted into a first-order system and integrated with RK4.
 
